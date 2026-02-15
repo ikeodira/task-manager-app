@@ -1,0 +1,40 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Complete Angular Tutorial",
+      "description": "Finish the official Angular tour of heroes tutorial.",
+      "priority": "high",
+      "dueDate": "2024-12-31T23:59:59.999Z",
+      "completed": false,
+      "reminder": true
+    },
+    {
+      "id": 2,
+      "title": "Buy Groceries",
+      "description": "Milk, Bread, Cheese, Eggs.",
+      "priority": "medium",
+      "dueDate": "2024-11-20T18:00:00.000Z",
+      "completed": false,
+      "reminder": false
+    },
+    {
+      "id": 3,
+      "title": "Clean the House",
+      "description": "Vacuum living room and wash dishes.",
+      "priority": "low",
+      "dueDate": "2024-11-25T10:00:00.000Z",
+      "completed": false,
+      "reminder": true
+    },
+    {
+      "id": 4,
+      "title": "How to Win",
+      "description": "I have to win at all time",
+      "priority": "medium",
+      "dueDate": "2026-02-15T13:33:20.617Z",
+      "createdAt": "2026-02-15T13:33:20.617Z",
+      "completed": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<div class="container">
+    <h2>Task List</h2>
+
+    <!-- Create Task Button -->
+    <div class="mb-4">
+        <a routerLink="/tasks/new" class="btn btn-primary mb-5">Create New Task</a>
+    </div>
+
+    <!-- Task List -->
+    <div class="list-group">
+        <a *ngFor="let task of tasks" [routerLink]="['/tasks', task.id]"
+            class="list-group-item list-group-item-action flex-column align-items-start"
+            [appHighlightCompleted]="task.completed">
+            <div class="d-flex w-100 justify-content-between">
+                <h5 class="mb-1">{{ task.title }}</h5>
+                <small>{{ task.dueDate | date:'shortDate' }}</small>
+            </div>
+            <p class="mb-1">{{ task.description | truncate:50:true }}</p>
+            <small>Priority: <span [class]="'badge badge-' + task.priority">{{ task.priority }}</span></small>
+        </a>
+    </div>
+</div>

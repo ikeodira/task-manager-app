@@ -1,0 +1,29 @@
+<div class="container">
+    <h2>Create New Task</h2>
+    <div class="card mb-4">
+        <div class="card-header">Task Details</div>
+        <div class="card-body">
+            <form (ngSubmit)="addTask()">
+                <div class="form-group">
+                    <label for="title">Title</label>
+                    <input type="text" id="title" class="form-control" [(ngModel)]="newTask.title" name="title" required
+                        placeholder="Enter task title">
+                </div>
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" class="form-control" [(ngModel)]="newTask.description" name="description"
+                        placeholder="Enter description"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="priority">Priority</label>
+                    <select id="priority" class="form-control" [(ngModel)]="newTask.priority" name="priority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary mt-2" [disabled]="!newTask.title">Add Task</button>
+            </form>
+        </div>
+    </div>
+</div>
